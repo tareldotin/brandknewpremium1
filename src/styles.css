@@ -1435,7 +1435,7 @@ textarea.form-control {
 }
 
 /* =========================================
-   ARTICLE RESPONSIVE
+ARTICLE RESPONSIVE
 ========================================= */
 
 @media (max-width: 800px) {
@@ -1501,7 +1501,7 @@ textarea.form-control {
 }
 
 /* =========================================
-   WRITE / EDITORIAL STUDIO
+  WRITE / EDITORIAL STUDIO
 ========================================= */
 
 .write-page {
@@ -2383,4 +2383,36 @@ textarea.form-control {
   .explore-results-heading h2 {
     font-size: 25px;
   }
+}
+
+/* ===== FULL DESKTOP WIDTH FIX ===== */
+
+html,
+body,
+#root {
+  width: 100%;
+  min-height: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  overflow-x: hidden;
+}
+
+/* Main page containers */
+.container,
+.home-container,
+.main-container,
+.page-container {
+  width: 100%;
+  max-width: 1900px;
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: clamp(24px, 5vw, 80px);
+  padding-right: clamp(24px, 5vw, 80px);
 }
